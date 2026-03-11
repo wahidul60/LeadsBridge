@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+    --container-container: 1440px;
+    --font-OSWALD: "Oswald", sans-serif;
+}
